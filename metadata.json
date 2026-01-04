@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Re-Generator",
+  "description": "Upload an image, let Gemini analyze it to create a descriptive prompt, and then use that prompt to generate a new, unique image.",
+  "requestFramePermissions": []
+}
